@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>챙겼어? · 커플 데이트 준비 앱</title>
+<meta name="description" content="데이트 유형을 고르면 챙길 준비물이 한눈에. 전날 저녁 7시엔 앱이 한 번 더 알려 줘요. Android 출시 준비 중.">
+<meta property="og:title" content="챙겼어? · “이런 것까지 챙겼어?”">
+<meta property="og:description" content="데이트 유형을 고르면 챙길 준비물이 한눈에 보여요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://re2031.github.io/chaeng/">
+<meta property="og:image" content="https://re2031.github.io/chaeng/img/share.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="챙겼어? 앱 홈 화면과 “이런 것까지 챙겼어?” 문구">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://re2031.github.io/chaeng/">
+<meta name="theme-color" content="#f9eee0">
+<link rel="icon" href="./img/icon.png">
+<link rel="preload" href="./img/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./landing.css">
+</head>
+<body>
+<header class="top wrap">
+ <img src="./img/wordmark.webp" alt="챙겼어?" width="480" height="164">
+ <span>Android 출시 준비 중</span>
+</header>
+
+<main>
+<section class="hero wrap">
+ <div class="hero-copy">
+  <h1>“이런 것까지 챙겼어?”</h1>
+  <p>데이트 유형을 고르면 챙길 준비물이 한눈에 보여요. 전날 저녁 7시엔 앱이 한 번 더 알려 줘요.</p>
+  <p class="status">지금은 내부 테스트 중이에요. 준비물 목록은 앱에 들어 있는 그대로예요. 하나씩 눌러 보세요.</p>
+ </div>
+
+ <div class="try" id="try">
+  <div class="types" role="group" aria-label="데이트 유형">
+   <button type="button" aria-pressed="true" data-type="picnic"><img src="./img/picnic-basket.webp" alt="">피크닉</button>
+   <button type="button" aria-pressed="false" data-type="movie"><img src="./img/movie-popcorn.webp" alt="">영화관</button>
+   <button type="button" aria-pressed="false" data-type="drive"><img src="./img/drive-car.webp" alt="">드라이브</button>
+   <button type="button" aria-pressed="false" data-type="day"><img src="./img/day-trip.webp" alt="">당일치기</button>
+   <button type="button" aria-pressed="false" data-type="stay"><img src="./img/overnight-trip.webp" alt="">숙박 여행</button>
+  </div>
+  <div class="list">
+   <div class="list-head"><p id="count" aria-live="polite">11개 중 0개 챙겼어요</p><div class="bar"><i id="bar"></i></div></div>
+   <ul id="items">
+    <li><label><input type="checkbox"><span>돗자리</span></label></li><li><label><input type="checkbox"><span>물티슈</span></label></li><li><label><input type="checkbox"><span>휴지</span></label></li><li><label><input type="checkbox"><span>마실 물</span></label></li><li><label><input type="checkbox"><span>간식 또는 도시락</span></label></li><li><label><input type="checkbox"><span>쓰레기봉투</span></label></li><li><label><input type="checkbox"><span>보조배터리</span></label></li><li><label><input type="checkbox"><span>자외선 차단제</span></label></li><li><label><input type="checkbox"><span>밴드</span></label></li><li><label><input type="checkbox"><span>날씨 확인</span></label></li><li><label><input type="checkbox"><span>머리끈</span></label></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="eve">
+ <div class="wrap">
+  <div>
+   <h2>전날 저녁 7시에<br>알려 드려요</h2>
+   <p>내일 데이트에 아직 챙길 것이 남았는지 앱이 먼저 물어봐요. 2시간 전 알림도 켤 수 있어요.</p>
+  </div>
+  <div class="notice" role="img" aria-label="알림 예시: 내일은 한강 피크닉 약속이 있어요. 아직 챙길 준비물이 3개 있어요.">
+   <img src="./img/icon.png" alt="" width="52" height="52">
+   <div><small>챙겼어? · 오후 7:00</small><b>내일은 ‘한강 피크닉’ 약속이 있어요</b><span>아직 챙길 준비물이 3개 있어요.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="screens wrap">
+ <div class="screen-row">
+  <div class="phone"><img src="./img/screen-home.webp" alt="홈 화면. 함께한 지 128일, 다음 기념일 봄이 생일 D-26, 다음 약속 한강 피크닉" width="640" height="1300" loading="lazy"></div>
+  <div>
+   <h2>기념일은<br>미리 알고</h2>
+   <p>함께한 날과 다음 기념일까지 남은 날을 홈에서 바로 봐요. 선물이나 예약을 챙길 시간이 생겨요.</p>
+  </div>
+ </div>
+ <div class="screen-row flip">
+  <div class="phone low"><img src="./img/screen-memories.webp" alt="함께한 날 화면. 5월 달력과 바다 보러 간 날의 사진과 메모" width="640" height="1300" loading="lazy"></div>
+  <div>
+   <h2>지난 데이트는<br>달력에 남겨요</h2>
+   <p>데이트가 끝나면 날짜를 눌러 사진과 짧은 메모로 그날을 기록해요.</p>
+  </div>
+ </div>
+</section>
+
+<section class="solo wrap">
+ <div>
+  <h2>혼자서도 바로 시작해요</h2>
+  <p>가입이나 커플 연결이 없어요. 한 사람만 설치해도 처음부터 끝까지 쓸 수 있어요.</p>
+ </div>
+ <div>
+  <h2>백업은 원할 때만</h2>
+  <p>Android에서는 내 구글 드라이브에 기록과 사진을 백업할 수 있어요. 연결하지 않아도 앱은 그대로 쓸 수 있고, 노트와 오늘의 노트는 백업하지 않아요.</p>
+ </div>
+</section>
+
+<section class="sense">
+ <div class="wrap">
+  <div>
+   <h2>챙겼어? 센스</h2>
+   <p>더 다양한 데이트가 필요할 때 고르는 유료 구독이에요. 비 오는 날, 캠핑 같은 데이트와 시즌 데이트를 열고, 준비물을 우리에게 맞게 고치고, 추억마다 사진을 여러 장 남길 수 있어요.</p>
+   <p class="fine">구독하지 않아도 기본 데이트 준비, 알림, 기념일, 추억 기록을 쓸 수 있어요. 대신 앱에 광고가 표시돼요.</p>
+  </div>
+  <ul class="packs">
+   <li><img src="./img/pack-rainy.webp" alt="" loading="lazy">비 오는 날</li><li><img src="./img/pack-camping.webp" alt="" loading="lazy">캠핑</li><li><img src="./img/pack-cafe.webp" alt="" loading="lazy">카페 투어</li><li><img src="./img/pack-show.webp" alt="" loading="lazy">전시·공연</li><li><img src="./img/pack-sea.webp" alt="" loading="lazy">바다·물놀이</li><li><img src="./img/pack-park.webp" alt="" loading="lazy">놀이공원</li>
+  </ul>
+ </div>
+</section>
+</main>
+
+<footer class="wrap">
+ <img src="./img/wordmark.webp" alt="챙겼어?" width="480" height="164" loading="lazy">
+ <nav aria-label="안내">
+  <a href="https://re2031.github.io/chaenggyeosseo-privacy/">개인정보처리방침</a>
+  <a href="https://re2031.github.io/chaenggyeosseo-privacy/terms.html">내부 테스트 이용약관</a>
+  <a href="https://re2031.github.io/chaenggyeosseo-privacy/home.html">앱 안내와 문의</a>
+ </nav>
+</footer>
+<script src="./landing.js"></script>
+</body>
+</html>
