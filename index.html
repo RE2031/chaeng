@@ -66,14 +66,21 @@
 
 <section class="screens wrap">
  <div class="screen-row">
-  <div class="phone"><img src="./img/screen-home.webp" alt="홈 화면. 함께한 지 128일, 다음 기념일 봄이 생일 D-26, 다음 약속 한강 피크닉" width="640" height="1300" loading="lazy"></div>
+  <div class="phone"><img src="./img/screen-checklist.webp" alt="한강 피크닉 준비 화면. 7개 중 4개 챙겼어요, 날씨가 쌀쌀해요를 누르면 겉옷과 담요 추가" width="640" height="1316" loading="lazy"></div>
+  <div>
+   <h2>춥다고 하기 전에<br>담요까지</h2>
+   <p>피크닉에서 ‘날씨가 쌀쌀해요’를 누르면 가벼운 겉옷과 담요가 준비물에 더해져요.</p>
+  </div>
+ </div>
+ <div class="screen-row">
+  <div class="phone"><img src="./img/screen-home.webp" alt="홈 화면. 함께한 지 128일, 다음 기념일 봄이 생일 D-26, 다음 약속 한강 피크닉" width="640" height="1316" loading="lazy"></div>
   <div>
    <h2>기념일은<br>미리 알고</h2>
    <p>함께한 날과 다음 기념일까지 남은 날을 홈에서 바로 봐요. 선물이나 예약을 챙길 시간이 생겨요.</p>
   </div>
  </div>
- <div class="screen-row flip">
-  <div class="phone low"><img src="./img/screen-memories.webp" alt="함께한 날 화면. 5월 달력과 바다 보러 간 날의 사진과 메모" width="640" height="1300" loading="lazy"></div>
+ <div class="screen-row">
+  <div class="phone"><img src="./img/screen-memories.webp" alt="함께한 날 화면. 5월 달력과 바다 보러 간 날의 사진과 메모" width="640" height="1316" loading="lazy"></div>
   <div>
    <h2>지난 데이트는<br>달력에 남겨요</h2>
    <p>데이트가 끝나면 날짜를 눌러 사진과 짧은 메모로 그날을 기록해요.</p>
@@ -92,16 +99,51 @@
  </div>
 </section>
 
-<section class="sense">
+<section class="sense" id="sense">
  <div class="wrap">
-  <div>
+  <div class="sense-head">
    <h2>챙겼어? 센스</h2>
-   <p>더 다양한 데이트가 필요할 때 고르는 유료 구독이에요. 비 오는 날, 캠핑 같은 데이트와 시즌 데이트를 열고, 준비물을 우리에게 맞게 고치고, 추억마다 사진을 여러 장 남길 수 있어요.</p>
-   <p class="fine">구독하지 않아도 기본 데이트 준비, 알림, 기념일, 추억 기록을 쓸 수 있어요. 대신 앱에 광고가 표시돼요.</p>
+   <p>비 오는 날부터 크리스마스까지, 그날에 맞는 준비물 목록을 열어 주는 유료 구독이에요. 눌러서 미리 보세요.</p>
   </div>
-  <ul class="packs">
-   <li><img src="./img/pack-rainy.webp" alt="" loading="lazy">비 오는 날</li><li><img src="./img/pack-camping.webp" alt="" loading="lazy">캠핑</li><li><img src="./img/pack-cafe.webp" alt="" loading="lazy">카페 투어</li><li><img src="./img/pack-show.webp" alt="" loading="lazy">전시·공연</li><li><img src="./img/pack-sea.webp" alt="" loading="lazy">바다·물놀이</li><li><img src="./img/pack-park.webp" alt="" loading="lazy">놀이공원</li>
-  </ul>
+  <div class="peek">
+   <h3>더 많은 데이트</h3>
+   <div class="picks" role="group" aria-label="더 많은 데이트">
+    <button type="button" aria-pressed="false" data-list="기념일 데이트"><img src="./img/anniversary-gift.webp" alt="" loading="lazy">기념일 데이트</button>
+    <button type="button" aria-pressed="true" data-list="비 오는 날"><img src="./img/pack-rainy.webp" alt="" loading="lazy">비 오는 날</button>
+    <button type="button" aria-pressed="false" data-list="캠핑"><img src="./img/pack-camping.webp" alt="" loading="lazy">캠핑</button>
+    <button type="button" aria-pressed="false" data-list="카페 투어"><img src="./img/pack-cafe.webp" alt="" loading="lazy">카페 투어</button>
+    <button type="button" aria-pressed="false" data-list="전시·공연"><img src="./img/pack-show.webp" alt="" loading="lazy">전시·공연</button>
+    <button type="button" aria-pressed="false" data-list="바다·물놀이"><img src="./img/pack-sea.webp" alt="" loading="lazy">바다·물놀이</button>
+    <button type="button" aria-pressed="false" data-list="놀이공원"><img src="./img/pack-park.webp" alt="" loading="lazy">놀이공원</button>
+   </div>
+   <h3>시즌 데이트</h3>
+   <div class="picks" role="group" aria-label="시즌 데이트">
+    <button type="button" aria-pressed="false" data-list="발렌타인"><img src="./img/season-valentine.webp" alt="" loading="lazy">발렌타인</button>
+    <button type="button" aria-pressed="false" data-list="화이트데이"><img src="./img/season-whiteday.webp" alt="" loading="lazy">화이트데이</button>
+    <button type="button" aria-pressed="false" data-list="크리스마스"><img src="./img/season-christmas.webp" alt="" loading="lazy">크리스마스</button>
+    <button type="button" aria-pressed="false" data-list="연말 카운트다운"><img src="./img/season-newyear.webp" alt="" loading="lazy">연말 카운트다운</button>
+   </div>
+   <p class="peek-out" id="peek" aria-live="polite"><b>비 오는 날</b><span>우산</span><span>실내 데이트 장소 확인</span><span>여분 양말</span><em>외 4가지</em></p>
+  </div>
+  <div class="compare">
+  <h3>무료와 무엇이 다른가요?</h3>
+  <table>
+   <thead><tr><td></td><th scope="col">무료</th><th scope="col">센스</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">기본 데이트 준비<small>피크닉, 영화관, 여행 등</small></th><td>돼요</td><td>돼요</td></tr>
+    <tr><th scope="row">알림 · 기념일 · 추억 기록</th><td>돼요</td><td>돼요</td></tr>
+    <tr><th scope="row">더 많은 데이트 7가지</th><td><span aria-label="안 돼요">–</span></td><td>돼요</td></tr>
+    <tr><th scope="row">시즌 데이트<small>앞으로 나올 것 포함</small></th><td><span aria-label="안 돼요">–</span></td><td>돼요</td></tr>
+    <tr><th scope="row">데이트 직접 만들기<small>빈 목록에서 우리만의 준비</small></th><td><span aria-label="안 돼요">–</span></td><td>돼요</td></tr>
+    <tr><th scope="row">준비물 추가 · 수정<small>이번 데이트에 필요한 것만</small></th><td><span aria-label="안 돼요">–</span></td><td>돼요</td></tr>
+    <tr><th scope="row">기본 준비물 편집<small>다음 데이트부터 우리 목록으로</small></th><td>광고 보고<br>그날 하루</td><td>언제든</td></tr>
+    <tr><th scope="row">오늘의 노트<small>밤 12시에 사라지는 메모</small></th><td><span aria-label="안 돼요">–</span></td><td>돼요</td></tr>
+    <tr><th scope="row">추억마다 사진</th><td>1장</td><td>5장</td></tr>
+    <tr><th scope="row">앱 광고</th><td>나와요</td><td>나오지<br>않아요</td></tr>
+   </tbody>
+  </table>
+  <p class="fine">원할 때만 고르는 구독이에요. 결제는 Google Play에서 하고 해지 전까지 자동으로 갱신돼요. 언제든 해지할 수 있고, 구독이 끝나도 기록은 그대로 남아요. 가격은 출시할 때 앱에서 확인할 수 있어요.</p>
+  </div>
  </div>
 </section>
 </main>
